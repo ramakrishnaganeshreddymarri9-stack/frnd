@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Friendship Day</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- Welcome -->
+
+<section id="welcome">
+
+<div class="card">
+
+<img src="bear.png">
+
+<div class="heart">💗</div>
+
+<h1>Happy Friendship Day</h1>
+
+<p>A special gift for my closest friend</p>
+
+<button id="giftBtn">
+Open My Gift →
+</button>
+
+</div>
+
+</section>
+
+<!-- Envelope -->
+
+<section id="envelopePage">
+
+<div class="envelope-wrapper">
+
+<svg id="envelopeSvg"
+     xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 300 220">
+
+    <!-- Back -->
+    <rect
+        x="40"
+        y="70"
+        width="220"
+        height="120"
+        rx="8"
+        fill="#f8dbe4"/>
+
+    <!-- Letter -->
+    <g id="letterGroup">
+
+        <rect
+            id="letter"
+            x="85"
+            y="82"
+            width="130"
+            height="92"
+            rx="8"
+            fill="#ffffff"
+            stroke="#ececec"
+            stroke-width="2"/>
+
+        <text
+            id="letterText"
+            x="150"
+            y="135"
+            text-anchor="middle"
+            font-size="24">
+            ❤️
+        </text>
+
+    </g>
+
+    <!-- Left Pocket -->
+    <polygon
+        points="40,70 150,145 40,190"
+        fill="#f1c7d3"/>
+
+    <!-- Right Pocket -->
+    <polygon
+        points="260,70 150,145 260,190"
+        fill="#f6d8df"/>
+
+    <!-- Bottom Pocket -->
+    <polygon
+        points="40,190 150,110 260,190"
+        fill="#efc3cf"/>
+
+    <!-- Top Flap -->
+    <polygon
+        id="flap"
+        points="40,70 150,145 260,70"
+        fill="#ebb7c5"/>
+
+</svg>
+</div>
+<div class="loader"></div>
+
+<p class="loading">
+Unfolding Magic...
+</p>
+</section>
+<section id="page3">
+
+    <h1 class="page-title">
+        hey J, you should know...
+    </h1>
+
+    <div class="reason-card">
+
+        <div class="card-content">
+
+            <img src="bear1.png" class="friend-img" alt="Bear">
+
+            <div class="text-box">
+
+                <h2>For My closest friend ❤️</h2>
+
+                <p>
+                   Jluu, you are a very special person.
+                    I silently thank universe for bringing you into my life 💖
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+<button id="next3" class="premium-btn">
+   Next Reason  💌→
+</button>
+</section>
+<section id="page4">
+
+    <h1 class="page-title">
+       hey J, you should know...
+    </h1>
+
+    <div class="reason-card">
+
+        <div class="card-content">
+
+            <img src="bear2.png" class="friend-img" alt="Bear">
+
+            <div class="text-box">
+
+                <h2>you are a gem 💎</h2>
+
+                <p>
+                    always sparkling and making life bright.A female friend like you is  1 in a billion
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+<button id="next4" class="premium-btn">
+   Next Reason  💌→
+</button>
+</section>
+<section id="page5">
+
+    <h1 class="page-title">
+        Infinite Joy 💛
+    </h1>
+
+    <div class="reason-card">
+
+        <div class="card-content">
+
+            <img src="bear3.png" class="friend-img" alt="Bear">
+
+            <div class="text-box">
+
+                <h2>Infinite Joy ✨</h2>
+
+                <p>
+                    I wish you endless joy,peace,and health lets celebrate many more together!
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+<button id="next5" class="premium-btn">
+   ➜
+</button>
+</section>
+<section id="page6">
+
+    <img src="bear4.png" class="friendship-img" alt="Best Friend">
+
+    <h1 class="friendship-title">
+        Happy Friendship Day
+    </h1>
+
+    <p class="friendship-subtitle">
+        for my wasteu 💙
+    </p>
+<button id="next6" class="premium-btn">
+   ➜
+</button>
+</section>
+<section id="page7">
+
+    <div class="memory-card">
+
+        <img src="bear5.png" class="memory-photo">
+
+        <p class="memory-text">
+            "Thank you for every laugh."
+        </p>
+
+    </div>
+<button id="next7" class="premium-btn">
+   ➜
+</button>
+</section>
+<section id="page8">
+
+    <div class="memory-card">
+
+        <img src="bear7.png" class="memory-photo">
+
+        <p class="memory-text">
+            "Thank you for every random conversation."
+        </p>
+
+    </div>
+<button id="next8" class="premium-btn">
+   ➜
+</button>
+</section>
+<section id="page9">
+
+    <div class="memory-card">
+
+        <img src="bear6.png" class="memory-photo">
+
+        <p class="memory-text">
+            "Thank you for making time for me."
+        </p>
+
+    </div>
+<button id="next9" class="premium-btn">
+   ➜
+</button>
+</section>
+<section id="page10">
+
+    <div class="memory-card">
+
+        <img src="bear8.png" class="memory-photo">
+
+        <p class="memory-text">
+            "life feels good when you have around me."
+        </p>
+
+    </div>
+<button id="next10" class="premium-btn">
+   ➜
+</button>
+</section>
+<section id="page11">
+
+    <div class="letter-paper">
+
+        <h1 class="letter-title">
+            Dear Jluu,
+        </h1>
+
+     <p class="jump-line">
+  <span>Thank</span>
+  <span>you</span>
+  <span>for</span>
+  <span>every</span>
+  <span>laugh</span>
+</p>
+
+        <p class="jump-line">
+             <span>Every</span>
+    <span>random</span>
+    <span>conversation,</span>
+        </p>
+	 <p class="jump-line">
+            <span>every</span>
+    <span>memory,</span>
+    <span>and</span>
+    <span>every</span>
+    <span>moment</span>
+        </p>
+	 <p class="jump-line">
+            <span>You</span>
+    <span>are</span>
+    <span>one</span>
+    <span>of</span>
+    <span>the</span>
+    <span>most</span>
+    <span>wonderful</span>
+    <span>friends</span>
+    <span>I</span>
+    <span>could</span>
+    <span>ever</span>
+    <span>ask</span>
+    <span>for.</span>
+    <span>💙</span>
+        </p>
+	 
+
+
+    </div>
+<button id="next11" class="premium-btn">
+   ➜
+</button>
+</section>
+<section id="page12">
+
+    <div class="polaroid-card">
+
+        <img src="bear3.png" class="polaroid-img" alt="Bear">
+
+        <h2 class="title">Happy friendship Day</h2>
+
+        <h1 class="name">Ammie💙</h1>
+
+        <p class="sub">close Friends Forever</p>
+
+        <div class="symbol">∞</div>
+
+    </div>
+
+</section>
+<script src="script.js"></script>
+</body>
+</html>
